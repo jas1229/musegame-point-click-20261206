@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lamplight — a point and click game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #10101c;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    width: min(100vw, 160vh);
+    height: auto;
+    aspect-ratio: 1024 / 640;
+    display: block;
+  }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1024" height="640"></canvas>
+<p id="status" class="visually-hidden">Lamplight is loading.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
